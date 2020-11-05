@@ -60,3 +60,28 @@
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Gest%C3%A3o/stakeholders.PNG?raw=true)
 
+
+•	**Histórias do usuário:**
+
+1) Como USUÁRIO, eu quero me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades.
+       a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.
+
+2) Como USUÁRIO, eu quero inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login nesta aplicação.
+      a. Ser redirecionado para tela de home.
+      b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades".
+
+3) Como USUÁRIO, eu quero clicar em um Disciplina e quero ver todos os detalhes nesta disciplina para saber quais são as atividades que eu preciso fazer nesta matéria.
+      a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades 
+
+4) Como USUÁRIO, eu quero clicar em um Atividade e quero ver todos os detalhes desta Atividade para saber como está o estado de "andamento" das minhas tarefas e ver minha situação de nota neste trabalho ou nesta prova.
+      a. Para o evento selecionado, quero ver data de entrega, descrição, pontuação máxima e nota final
+
+5) Como USUÁRIO, eu quero adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria.
+      a. Para adicionar nova Disciplina terei que preencher o seguintes campos: nome da disciplina, período, horário, local, professor, material e escolher o status.
+
+6) Como USUÁRIO, eu quero adicionar novas atividades com objetivo de organizar minhas tarefas nesta matéria.
+     a. Para adicionar nova Atividade terei que preencher os seguintes campos: nome da atividade, data de entrega, pontuação máxima, escolher o status e tipo de avaliação. 
+
+7) Como USUÁRIO, eu quero editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina.
+
+8) Como USUÁRIO, eu quero editar as Atividades com intuito de alterar os dados das tarefas ou excluir alguma tarefa.
