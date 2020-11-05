@@ -1,4 +1,4 @@
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Images/Home.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Prot%C3%B3tipo/Home.png)
 
 | Primeiro cabeçalho  |  Segundo cabeçalho  |
 | ------------------- | ------------------- |
