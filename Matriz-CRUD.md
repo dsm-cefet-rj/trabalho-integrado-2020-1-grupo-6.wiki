@@ -7,8 +7,8 @@
 |  Editar Perfil |   | | U |
 |  Listar Disciplinas |   | R |   |
 |  Listar Atividades | R | |   |
-|  Criar Disciplinas |   | C |   |
-|  Criar Atividades | C | |   |
+|  Criar Disciplina |   | C |   |
+|  Criar Atividade | C | |   |
 |  Remover Disciplina |   | D |   |
 |  Remover Atividade | D | |   |
 | Editar Disciplina |   | U |   |
