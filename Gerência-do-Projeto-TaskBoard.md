@@ -56,9 +56,9 @@
 3.	Plataforma de hospedagem de arquivos e código-fonte com controle de versão usando Git (Github)
 4.	Editor de código-fonte (Visual Studio Code)
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Gest%C3%A3o/calend%C3%A1rio%20de%20entregas.PNG)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Gest%C3%A3o/PRINCIPAIS%20ENTREGAS.PNG)
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Gest%C3%A3o/stakeholders.PNG?raw=true)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Gest%C3%A3o/stakeholders.PNG)
 
 
 •	**Histórias do usuário:**
