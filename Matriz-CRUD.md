@@ -1,4 +1,4 @@
-|Funcionalidades\Entidades  | Atividade | Disciplina | Usuário |
+|Funcionalidades/Entidades  | Atividade | Disciplina | Usuário |
 | ------------------- | ------------------- |------------------- |------------------- |
 |  Fazer login  |   |  | CR |
 |  Criar conta |  |  | C |
