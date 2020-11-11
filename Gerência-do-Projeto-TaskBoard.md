@@ -28,7 +28,7 @@
 3.	permite uma melhor organização dos estudos;
 4.	Maior controle na correspondência entre uma disciplina com suas respectivas atividades e tarefas;
 
-• #	**Critérios De Aceitação e Término**
+#	**Critérios De Aceitação e Término**
 ***
 
     ___O projeto será aceito após satisfazer os seguintes critérios___:
@@ -42,20 +42,20 @@
 2.	Entregue Back-end
 3.	Realizado e aprovado nos testes necessários
 
-• #	**Riscos**
+ #	**Riscos**
 ***
 1.	Tempo curto para entregas
 2.	Falhas nas funcionalidades
 3.	Saída de membros importantes
 4.	falta de preparo das pessoas da equipe
 
-• #	**Recursos Humanos:**
+ #	**Recursos Humanos:**
 ***
 1.	Time de Gerencia (4 membros)
 2.	Time de Desenvolvedores (2 membros)
 3.	Time de Testes (3 membros)
 
-• #	**Recursos Físicos:**
+ #	**Recursos Físicos:**
 ***
 1.	Computador Pessoal
 2.	Internet Pessoal
@@ -67,21 +67,21 @@
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Gest%C3%A3o/stakeholders.PNG)
 
 
-• #	**Histórias do usuário:**
+ #	**Histórias do usuário:**
 ***
 
 1) ___Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login neste aplicativo.
-      a. Ser redirecionado para tela de home__.
-      b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades".
-2) Como USUÁRIO, eu gostaria de me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades.
-       a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.
+      ___a. Ser redirecionado para tela de home__.
+      ___b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades"___.
+2) ___Como USUÁRIO, eu gostaria de me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades___.
+         ___a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.___
 
-3) Como USUÁRIO, eu gostaria de visualizar meu perfil com objetivo ver todas as minhas informações pessoais.
+3) ___Como USUÁRIO, eu gostaria de visualizar meu perfil com objetivo ver todas as minhas informações pessoais___.
 
-4) Como USUÁRIO, eu gostaria de editar o meu perfil com objetivo de alterar as minhas informações de nome completo e de o curso ou de excluir o meu perfil.
+4) ___Como USUÁRIO, eu gostaria de editar o meu perfil com objetivo de alterar as minhas informações de nome completo e de o curso ou de excluir o meu perfil___.
 
-5) Como USUÁRIO, eu gostaria de clicar em uma Disciplina e quero ver todos os detalhes nesta disciplina para saber quais são as atividades que eu preciso fazer nesta matéria. 
-     a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades 
+5) ___Como USUÁRIO, eu gostaria de clicar em uma Disciplina e quero ver todos os detalhes nesta disciplina para saber quais são as atividades que eu preciso fazer nesta matéria___.
+            ___a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades____
 
 6) Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria.
       a. Para adicionar nova Disciplina terei que preencher o seguintes campos: nome da disciplina, período, horário, local, professor, material e escolher o status.
