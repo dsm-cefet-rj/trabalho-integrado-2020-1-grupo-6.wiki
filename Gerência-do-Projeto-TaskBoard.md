@@ -29,9 +29,9 @@
 3.	permite uma melhor organização dos estudos;
 4.	Maior controle na correspondência entre uma disciplina com suas respectivas atividades e tarefas;
 
-#	**Critérios De Aceitação e Término**
+#	Critérios De Aceitação e Término
 
-    ___O projeto será aceito após satisfazer os seguintes critérios___:    
+    O projeto será aceito após satisfazer os seguintes critérios:    
 
 1.	O Universitário consegue Gerenciar suas disciplinas
 2.	O  Universitário consegue Gerenciar suas atividades
