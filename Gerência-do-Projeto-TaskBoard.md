@@ -1,9 +1,10 @@
 
-•	**Sumário Executivo**
+#	**Sumário Executivo**
 ***
 
 	Foi visto, após análise, que a necessidade dos Universitários por um melhor gereciamento das suas atividades acadêmica fez com que surgir-se este aplicativo.  Além disso, este documento também tem objetivo de expor algumas soluções para este problema e explicar a motivação do projeto e sua viabilidade técnica e econômica.
-•	 **Declaração Do Problema ou Necessidade**
+#	 **Declaração Do Problema ou Necessidade**
+***
 
 	A necessidade dos Universitários de se organizar e gerenciar suas atividades acadêmica de maneira prática, detalhada e segura. Os universitários reclamam da necessidade de possuir um maior controle de tempo e de organização dos estudos, tendo como umas das metas fazer todas as tarefas proposta pelos professores no tempo estipulado e sem atraso. Com isso garantindo uma maior eficiência nos estudos, nas notas dos trabalhos e principalmente nas provas. Essa necessidade é maior nos alunos que trabalham e estudam e nos alunos que fazem muitas disciplinas num mesmo período, pois, o tempo de estudo e de fazer as tarefas é muito curto. 
 
@@ -64,26 +65,29 @@
 
 •	**Histórias do usuário:**
 
-1) Como USUÁRIO, eu gostaria de me cadastrar neste aplicativo com objetivo de utilizar todas suas funcionalidades.
-       a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.
 
-2) Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login nesta aplicação.
+1) Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login neste aplicativo.
       a. Ser redirecionado para tela de home.
       b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades".
+2) Como USUÁRIO, eu gostaria de me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades.
+       a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.
 
-3) Como USUÁRIO, eu gostaria de clicar em um Disciplina e quero ver todos os detalhes nesta disciplina para saber quais são as atividades que eu preciso fazer nesta matéria.
-      a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades 
+3) Como USUÁRIO, eu gostaria de visualizar meu perfil com objetivo ver todas as minhas informações pessoais.
 
-4) Como USUÁRIO, eu gostaria de clicar em um Atividade e quero ver todos os detalhes desta Atividade para saber como está o estado de "andamento" das minhas tarefas e ver minha situação de nota neste trabalho ou nesta prova.
-      a. Para o evento selecionado, quero ver data de entrega, descrição, pontuação máxima e nota final
+4) Como USUÁRIO, eu gostaria de editar o meu perfil com objetivo de alterar as minhas informações de nome completo e de o curso ou de excluir o meu perfil.
 
-5) Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria.
+5) Como USUÁRIO, eu gostaria de clicar em uma Disciplina e quero ver todos os detalhes nesta disciplina para saber quais são as atividades que eu preciso fazer nesta matéria. 
+     a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades 
+
+6) Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria.
       a. Para adicionar nova Disciplina terei que preencher o seguintes campos: nome da disciplina, período, horário, local, professor, material e escolher o status.
 
-6) Como USUÁRIO,eu gostaria de adicionar novas atividades com objetivo de organizar minhas tarefas nesta matéria.
+7) Como USUÁRIO, eu gostaria de editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina. 
+
+8) Como USUÁRIO, eu gostaria de clicar em um Atividade e quero ver todos os detalhes desta Atividade para saber como está o estado de "andamento" das minhas tarefas e ver minha situação de nota neste trabalho ou nesta prova.
+      a. Para o evento selecionado, quero ver data de entrega, descrição, pontuação máxima e nota final
+
+9) Como USUÁRIO, eu gostaria de adicionar novas atividades com objetivo de organizar minhas tarefas nesta matéria. 
      a. Para adicionar nova Atividade terei que preencher os seguintes campos: nome da atividade, data de entrega, pontuação máxima, escolher o status e tipo de avaliação. 
 
-7) Como USUÁRIO,eu gostaria de editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina.
-
-8) Como USUÁRIO,eu gostaria de editar as Atividades com intuito de alterar os dados das tarefas ou excluir alguma tarefa.
-
+10) Como USUÁRIO ,eu gostaria de editar as Atividades com intuito de alterar os dados das tarefas ou excluir alguma tarefa.. 
