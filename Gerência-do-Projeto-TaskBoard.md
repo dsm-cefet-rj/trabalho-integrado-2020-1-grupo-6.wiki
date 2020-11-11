@@ -78,7 +78,7 @@
 
 2) ___Como USUÁRIO, eu gostaria de me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades___.
 
-         ___a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.___
+  ___a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.___
 
 3) ___Como USUÁRIO, eu gostaria de visualizar meu perfil com objetivo ver todas as minhas informações pessoais___.
 
