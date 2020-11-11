@@ -8,19 +8,19 @@
 
 	A necessidade dos Universitários de se organizar e gerenciar suas atividades acadêmica de maneira prática, detalhada e segura. Os universitários reclamam da necessidade de possuir um maior controle de tempo e de organização dos estudos, tendo como umas das metas fazer todas as tarefas proposta pelos professores no tempo estipulado e sem atraso. Com isso garantindo uma maior eficiência nos estudos, nas notas dos trabalhos e principalmente nas provas. Essa necessidade é maior nos alunos que trabalham e estudam e nos alunos que fazem muitas disciplinas num mesmo período, pois, o tempo de estudo e de fazer as tarefas é muito curto. 
 
-• #	Opções De Solução
+#	Opções De Solução
 ***
 
 	Após longa pesquisa, foi levantado algumas possíveis soluções, sendo elas:
 1.	Seria comprar uma agenda ou caderno e anotar o necessário para poder se organizar nas tarefas das disciplinas. 
 2.	Criação de uma aplicação web,com suporte para mobiles,onde o estudante pode acessar o aplicativo após se logar, informando o nome do usuário e senha. logo em seguida mostrará uma página principal onde é possível visiualizar todas suas disciplinas e suas atividades. Aonde os estudante Universitários teram maior facilidade de gerenciar suas atividades relacionadas a cada disciplina cursada.
 
-• #	**Recomendação De Solução**
+ #	**Recomendação De Solução**
 ***
 
 	Após análise, foi visto que a solução 2 possui um melhor custo-benefício ao longo prazo. Além disso, ele traz para os estudantes Universitários uma maior facilidade tanto de transporte quanto gerenciamento do seu tempo e recurso financeiro, além disso, facilita muito no processo de organização dos estudos e das atividades proposta por cada disciplina cursada.
 
-• #	**Benefícios**
+ #	**Benefícios**
 ***
 
 1.	Menor custo a longo prazo;
