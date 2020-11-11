@@ -30,7 +30,6 @@
 
 #	**Critérios De Aceitação e Término**
 
-
     ___O projeto será aceito após satisfazer os seguintes critérios___:
 
 1.	O Universitário consegue Gerenciar suas disciplinas
@@ -84,12 +83,12 @@
 
 5) ___Como USUÁRIO, eu gostaria de clicar em uma Disciplina e quero ver todos os detalhes nesta disciplina para saber quais são as atividades que eu preciso fazer nesta matéria___.
 
-            ___a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades____
+            ___a.Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades___
 
 
 6) ___Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria___.
 
-      a. Para adicionar nova Disciplina terei que preencher o seguintes campos: nome da disciplina, período, horário, local, professor, material e escolher o status.
+      ___a. Para adicionar nova Disciplina terei que preencher o seguintes campos: nome da disciplina, período, horário, local, professor, material e escolher o status___.
 
 7) ___Como USUÁRIO, eu gostaria de editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina___. 
 
