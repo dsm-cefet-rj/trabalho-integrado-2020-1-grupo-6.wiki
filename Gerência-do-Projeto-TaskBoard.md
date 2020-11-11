@@ -77,6 +77,7 @@
       ___b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades"___.
 
 2) ___Como USUÁRIO, eu gostaria de me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades___.
+
          ___a. Para me cadastrar preciso preencher os seguintes campos: nome completo, nome de usuário, curso, senha e confirme sua senha.___
 
 3) ___Como USUÁRIO, eu gostaria de visualizar meu perfil com objetivo ver todas as minhas informações pessoais___.
@@ -94,6 +95,7 @@
 7) ___Como USUÁRIO, eu gostaria de editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina___. 
 
 8) ___Como USUÁRIO, eu gostaria de clicar em um Atividade e quero ver todos os detalhes desta Atividade para saber como está o estado de "andamento" das minhas tarefas e ver minha situação de nota neste trabalho ou nesta prova___.
+
       ___a. Para o evento selecionado, quero ver data de entrega, descrição, pontuação máxima e nota final___.
 
 9) ___Como USUÁRIO, eu gostaria de adicionar novas atividades com objetivo de organizar minhas tarefas nesta matéria___. 
