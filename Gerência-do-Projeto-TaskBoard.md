@@ -1,14 +1,14 @@
 
 #	Sumário Executivo
-***
+
 
 	Foi visto, após análise, que a necessidade dos Universitários por um melhor gereciamento das suas atividades acadêmica fez com que surgir-se este aplicativo.  Além disso, este documento também tem objetivo de expor algumas soluções para este problema e explicar a motivação do projeto e sua viabilidade técnica e econômica.
 #	 Declaração Do Problema ou Necessidade
-***
+
 
 	A necessidade dos Universitários de se organizar e gerenciar suas atividades acadêmica de maneira prática, detalhada e segura. Os universitários reclamam da necessidade de possuir um maior controle de tempo e de organização dos estudos, tendo como umas das metas fazer todas as tarefas proposta pelos professores no tempo estipulado e sem atraso. Com isso garantindo uma maior eficiência nos estudos, nas notas dos trabalhos e principalmente nas provas. Essa necessidade é maior nos alunos que trabalham e estudam e nos alunos que fazem muitas disciplinas num mesmo período, pois, o tempo de estudo e de fazer as tarefas é muito curto. 
 
-• #	**Opções De Solução**
+• #	Opções De Solução
 ***
 
 	Após longa pesquisa, foi levantado algumas possíveis soluções, sendo elas:
