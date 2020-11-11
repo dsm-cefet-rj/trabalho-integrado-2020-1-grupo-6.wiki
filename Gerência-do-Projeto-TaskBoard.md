@@ -72,7 +72,8 @@
 
 1) ___Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login neste aplicativo.___
 
-      ___a. Ser redirecionado para tela de home__.
+      ___a. Ser redirecionado para tela de home___.
+
       ___b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades"___.
 
 2) ___Como USUÁRIO, eu gostaria de me cadastrar neste aplicatico com objetivo de utilizar todas suas funcionalidades___.
