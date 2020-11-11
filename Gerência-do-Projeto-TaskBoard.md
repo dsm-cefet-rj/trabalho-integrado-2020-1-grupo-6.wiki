@@ -3,6 +3,7 @@
 
 
 	Foi visto, após análise, que a necessidade dos Universitários por um melhor gereciamento das suas atividades acadêmica
+
  fez com que surgir-se este aplicativo.  Além disso, este documento também tem objetivo de expor algumas soluções para este problema e explicar a motivação do projeto e sua viabilidade técnica e econômica.
 
 #	 Declaração Do Problema ou Necessidade
