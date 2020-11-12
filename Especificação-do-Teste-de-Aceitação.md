@@ -30,19 +30,20 @@ _BDD - Behavior Driven Development_
 
 ## Testes
 
-1 Logar    
-2 Criar Conta    
-3 Listar Disciplinas    
-4 Listar Atividades    
-5 Criar Disciplinas    
-6 Criar Atividades    
-7 Editar Disciplinas    
-8 Editar Atividades    
-9 Remover Disciplinas    
-10 Remover Atividades    
+1. [Fazer Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/fazer_login.feature)
+2. [Criar Conta](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/criar_conta.feature)
+3. [Visualizar Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/visualizar_perfil.feature)
+4. [Editar Conta](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/editar_perfil.feature)
+5. [Criar Atividade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/criar_atividade.feature)
+6. [Visualizar Ativide](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/visualizar_atividade.feature)
+7. [Listar Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/listar_atividade.feature)
+8. [Editar Atividade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/editar_atividade.feature)
+9. [Criar Disciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/criar_disciplina.feature)
+10. [Visualizar Disciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/visualizar_disciplina.feature)
+11. [Listar Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/listar_disciplinas.feature)
+12. [Editar Disciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/cypress/integration/editar_disciplina.feature)
 
-
-
+<!--
 ### 1. Logar
 Dado que existe um usuário ativo no sistema
 
@@ -114,3 +115,4 @@ Dado que um usuário tenha clicado em uma atividade da lista Minhas Atividades
 Quando o usuário clicar no ícone da “lixeira”
 
 Então a atividade será removida e ele será redirecionado para a página da disciplina onde estava a atividade
+-->
