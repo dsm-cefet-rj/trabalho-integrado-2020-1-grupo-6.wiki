@@ -93,9 +93,11 @@ ___Como USUÁRIO, eu gostaria de clicar em uma Disciplina e quero ver todos os d
 
       ___a. Para o evento selecionado, quero ver período, horário, local, professor, material e as atividades___.
 
-# UH6 ___Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria___.
+**# UH6 **
+___Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de organizar minhas atividades nesta matéria___.
 
       ___a. Para adicionar nova Disciplina terei que preencher o seguintes campos: nome da disciplina, período, horário, local, professor, material e escolher o status___.
+
 
 **# UH7**
  ___Como USUÁRIO, eu gostaria de editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina___. 
