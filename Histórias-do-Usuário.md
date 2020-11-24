@@ -1,12 +1,12 @@
-#	**Histórias do usuário:**
+#	**Histórias do Usuário:**
 
 
 
 
 
-#   *__UH_01.__*
+#   *__UH_01__*
 
-___Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login neste aplicativo.___
+__Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previamente cadastrada para realizar o meu login neste aplicativo.__
 
       ___a. Ser redirecionado para tela de home___.
 
