@@ -10,7 +10,7 @@ __Como USUÁRIO, eu gostaria de inserir meu nome de usuário e minha senha previ
 
       a. Ser redirecionado para tela de home__.
 
-      b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas" e "Minhas Atividades".
+      b. Na tela de home deve ter duas opções de visualização que são "Minhas Disciplinas", "Minhas Atividades" e Meu Perfil.
 
 #   *__UH_02__*
  __Como USUÁRIO, eu gostaria de me cadastrar neste aplicatiVo com objetivo de utilizar todas suas funcionalidades__.
