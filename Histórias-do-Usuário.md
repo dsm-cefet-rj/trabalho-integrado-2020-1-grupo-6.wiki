@@ -35,7 +35,7 @@ __Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de orga
 
 
 #   *__UH_07__*
- __Como USUÁRIO, eu gostaria de editar Disciplinas com intuito de alterar conteúdos dos campos preenchidos ou excluir alguma disciplina__. 
+ __Como USUÁRIO, eu gostaria de listar todas as Disciplinas que eu estou cursando com objetivo de visualizar a duração e o  status desta disciplina__. 
 
 #   *__UH_08__*
  __Como USUÁRIO, eu gostaria de clicar em um Atividade e quero ver todos os detalhes desta Atividade para saber como está o estado de "andamento" das minhas tarefas e ver minha situação de nota neste trabalho ou nesta prova__.
