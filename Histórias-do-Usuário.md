@@ -48,4 +48,4 @@ __Como USUÁRIO, eu gostaria de adicionar novas disciplinas com objetivo de orga
      a. Para adicionar nova Atividade terei que preencher os seguintes campos: nome da atividade, data de entrega, pontuação máxima, escolher o status e tipo de avaliação. 
 
 #   *__UH_10__*
- ___Como USUÁRIO ,eu gostaria de editar as Atividades com intuito de alterar os dados das tarefas ou excluir alguma tarefa___. 
+ ___Como USUÁRIO ,eu gostaria de listar todas as Atividades que tenho que fazer com intuito de visualizar a data e o status da  entrega do trabalho ou da prova___. 
