@@ -1,0 +1,12 @@
+# Documentação As is
+
+## Estilo de Arquitetura
+
+​	O projeto do grupo em questão utiliza uma estilo arquitetural baseado em **Camadas**, mais precisamente o estilo **Client-Servidor**. 
+
+​	Nesse estilo arquitetural, existem 2 camadas principais:
+
+- [Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end)
+- [Front-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end)
+
+​	A comunicação entre essas duas camadas é feita por chamadas HTTP através da internet. Essas chamadas, ou comunicações, são [iniciadas pelo cliente](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/pages/Cadastro/index.js#L24). Não existe comunicação entre os clientes.
