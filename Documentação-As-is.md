@@ -10,3 +10,11 @@
 - [Front-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end)
 
 ​	A comunicação entre essas duas camadas é feita por chamadas HTTP através da internet. Essas chamadas, ou comunicações, são [iniciadas pelo cliente](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/pages/Cadastro/index.js#L24). Não existe comunicação entre os clientes.
+
+### Back-end
+
+​	Dento do Back-end, a aplicação está organizada em um padrão MVC, porém sem a View, que seria o Front-end. Existe a pasta [models](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end/src/models), em que cada entidade se encontra em um arquivo. A pasta [controllers](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end/src/controllers) contém cada controller em um arquivo.
+
+​	A arquitetura do Back-end fica dessa forma:
+
+![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_as_is_backend.png)
