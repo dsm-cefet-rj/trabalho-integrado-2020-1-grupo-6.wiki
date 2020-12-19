@@ -17,7 +17,7 @@
 
 ​	A arquitetura do Back-end fica dessa forma:
 
-![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_as_is_backend.png)
+![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_backend%20(1).png)
 
 ### Front-end
 
