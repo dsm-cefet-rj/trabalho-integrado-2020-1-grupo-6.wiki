@@ -20,3 +20,18 @@
 ![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_as_is_backend.png)
 
 ### Front-end
+
+
+
+Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo: 
+
+|        Módulo       |   Responsabilidade  |
+| ------------------- | ------------------- |
+|  Models             |                     |
+|  Routes             |                     |
+|  Controllers        |                     |
+|  Pages              | Módulo responsável por armazenar as páginas que serão renderizadas na aplicação. Elas se conectam ao backend para buscar as informações necessárias para criar suas páginas de forma dinâmica|
+|  Components         |                     |
+|  Render             |                     |
+|  Database           |                     |
+|  Testes Unitários   |                     |
