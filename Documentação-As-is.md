@@ -37,13 +37,26 @@ Para entender melhor a função de cada um desse módulos, observe a tabela de r
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo: 
 
-|        Módulo       |   Responsabilidade  |
+|        Componente   |   Responsabilidade  |
 | ------------------- | ------------------- |
-|  Models             |                     |
-|  Routes             | Realiza a gestão das rotas disponibilizadas pela aplicação. Interage com a camada de Controllers com o objetivo de realiar as transações necessárias.                   |
-|  Controllers        |                     |
-|  Pages              | Módulo responsável por armazenar as páginas que serão renderizadas na aplicação. Elas se conectam ao backend para buscar as informações necessárias para criar suas páginas de forma dinâmica.|
-|  Components         |                     |
-|  Render             |                     |
-|  Database           | Responsável por armazenar as informações da aplicação e usuários.                    |
-|  Testes Unitários   | Tem o objetivo de realizar os testes da aplicação, de modo a garantir seu funcionamento.                    |
+|  [Index](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/index.js)              | Ponto de partida para uma aplicação em React. Arquivo que será referenciado pelo HTML. |
+|  [App](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/App.js)                | Este componente encapsula toda a aplicação em React. O componente de rotas fica dentro do App. |
+|  [Routes](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/routes.js)             | Realiza a gestão das rotas disponibilizadas pela aplicação. Mapeia cada url a um componente para ser usado no [App](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/App.js) |
+|  [Pages](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages)              | Módulo responsável por armazenar as páginas que serão renderizadas na aplicação. |
+|  [Store](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/store)              | Módulo que encapsula o Redux na aplicação. |
+|  [Index (Store)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/store/index.js)      | Cria uma store do redux utilizando os reducers. |
+|  [Reducer](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/store/reducer.js)            | Contém o reducer da aplicação além de conter o estado global inicial da aplicação. |
+|  [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/Atividades)  |  Componente de visualizar uma lista das atividades que o usuário criou.|
+|  [Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/Cadastro)| Componente que é o usuário utiliza para realizar o cadastro na aplicação. |
+| [CriarAtividade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/CriarAtividade) | Componente utilizado para criar uma atividade de certa disciplina|
+| [CriarDisciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/CriarDisciplina) | Componente utilizado para criar uma disciplina.|
+| [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/Disciplinas) | Componente utilizado para visualizar uma lista das disciplinas criadas pelo usuário. |
+| [EditarAtividade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/EditarAtividade) | Componente utilizado para editar as informações de uma atividade. |
+| [EditarDisciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/EditarDisciplina) | Componente utilizado para editar as informações de uma disciplina. |
+| [EditarPerfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/EditarPerfil) | Componente utilizado para editar as informações do perfil do usuário. |
+| [Home](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/Home) | Componente utilizado como página  inicial da aplicação. |
+| [Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/Login) | Componente utilizado como página  inicial da aplicação. |
+| [Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/Perfil) | Componente utilizado para o usuário visualizar as informações do perfil. |
+| [VerAtividade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/VerAtividade) | Componente utilizado para o usuário ver as informações de uma atividade |
+| [VerDisciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/VerDisciplina) | Componente utilizado para o usuário ver as informações de uma disciplina e as atividades relacionadas a essa disciplina|
+|  [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)   | Módulo de testes |
