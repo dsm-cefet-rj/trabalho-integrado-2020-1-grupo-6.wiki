@@ -28,10 +28,10 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 |        Módulo       |   Responsabilidade  |
 | ------------------- | ------------------- |
 |  Models             |                     |
-|  Routes             |                     |
+|  Routes             | Realiza a gestão das rotas disponibilizadas pela aplicação. Interage com a camada de Controllers com o objetivo de realiar as transações necessárias.                   |
 |  Controllers        |                     |
-|  Pages              | Módulo responsável por armazenar as páginas que serão renderizadas na aplicação. Elas se conectam ao backend para buscar as informações necessárias para criar suas páginas de forma dinâmica|
+|  Pages              | Módulo responsável por armazenar as páginas que serão renderizadas na aplicação. Elas se conectam ao backend para buscar as informações necessárias para criar suas páginas de forma dinâmica.|
 |  Components         |                     |
 |  Render             |                     |
-|  Database           |                     |
-|  Testes Unitários   |                     |
+|  Database           | Responsável por armazenar as informações da aplicação e usuários.                    |
+|  Testes Unitários   | Tem o objetivo de realizar os testes da aplicação, de modo a garantir seu funcionamento.                    |
