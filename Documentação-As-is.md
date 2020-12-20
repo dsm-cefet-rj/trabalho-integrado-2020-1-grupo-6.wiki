@@ -61,7 +61,7 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [VerDisciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/VerDisciplina) | Componente utilizado para o usuário ver as informações de uma disciplina e as atividades relacionadas a essa disciplina|
 |  [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)   | Módulo de testes |
 
-# Diagrama de Comunicação
+### Diagrama de Comunicação
 
 O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. O caso de uso escolhido no diagrama abaixo é o "Adicionar disciplina".
 
