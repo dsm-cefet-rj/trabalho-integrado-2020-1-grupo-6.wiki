@@ -13,7 +13,7 @@
 
 ### Back-end
 
-​	Dento do Back-end, a aplicação está organizada em um padrão MVC, porém sem a View, que seria o Front-end. Existe a pasta [models](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end/src/models), em que cada entidade se encontra em um arquivo. A pasta [controllers](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end/src/controllers) contém cada controller em um arquivo.
+​	Dentro do Back-end, a aplicação está organizada em um padrão MVC, porém sem a View, que seria o Front-end. Existe a pasta [models](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end/src/models), em que cada entidade se encontra em um arquivo. A pasta [controllers](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Back-end/src/controllers) contém cada controller em um arquivo.
 
 ​	A arquitetura do Back-end fica dessa forma:
 
@@ -60,3 +60,9 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [VerAtividade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/VerAtividade) | Componente utilizado para o usuário ver as informações de uma atividade |
 | [VerDisciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/VerDisciplina) | Componente utilizado para o usuário ver as informações de uma disciplina e as atividades relacionadas a essa disciplina|
 |  [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)   | Módulo de testes |
+
+# Diagrama de Comunicação
+
+O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. O caso de uso escolhido no diagrama abaixo é o "Adicionar disciplina".
+
+![Diagrama de comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_comunicacao.png)
