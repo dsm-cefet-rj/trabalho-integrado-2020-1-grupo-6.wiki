@@ -35,18 +35,17 @@ Para entender melhor a função de cada um desse módulos, observe a tabela de r
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo: 
 
-|        Módulo       |   Responsabilidade  |
+|     Componente      |   Responsabilidade  |
 | ------------------- | ------------------- |
-|  Models             |                     |
-|  Routes             | Realiza a gestão das rotas disponibilizadas pela aplicação. Interage com a camada de Controllers com o objetivo de realiar as transações necessárias.                     |
-|  Controllers        |                     |
-|  Pages              |                     |
-|  Home              |  Componente responsável pela renderização da página inicial da aplicação                  |
-|  Perfil             | Componente responsável pela edição, visualização e criação de perfis                   |
-|  Atividades              | Componente responsável pela criação, edição e visualização de atividades                    |
-|  Disciplinas             | Componente responsável pela criação, edição e visualização de disciplinas                    |
-|  Login              | Componente responsável pela efetivação do login do usuário                    |
-|  Components         |                     |
-|  Render             |                     |
-|  Database           | Responsável por armazenar as informações da aplicação e usuários.                    |
-|  Testes Unitários   | Tem o objetivo de realizar os testes da aplicação, de modo a garantir seu funcionamento.                    |
+| Index              | Ponto de partida para uma aplicação em React. Arquivo que será referenciado pelo HTML.                            |
+| App                | Este componente encapsula toda a aplicação em React. O componente de rotas fica dentro do App.                    |
+| Routes             | Realiza a gestão das rotas disponibilizadas pela aplicação. Mapeia cada url a um componente para ser usado no App |
+| Store              | Módulo que encapsula o Redux na aplicação.                                                                        |
+| Index(Store)       | Cria uma store do redux utilizando os reducers.                                                                   |
+| Reducer            | Contém o reducer da aplicação além de conter o estado global inicial da aplicação.                                |
+| Home               |  Componente responsável pela renderização da página inicial da aplicação                                          |
+| Perfil             | Componente responsável pela edição, visualização e criação de perfis                                              |
+| Atividades         | Componente responsável pela criação, edição e visualização de atividades                                          |
+| Disciplinas        | Componente responsável pela criação, edição e visualização de disciplinas                                         |
+| Login              | Componente responsável pela efetivação do login do usuário                                                        |
+| Cypress            | Componente que contém os testes da aplicação, de modo a garantir seu funcionamento.                               |
