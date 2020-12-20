@@ -37,15 +37,15 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 
 |     Componente      |   Responsabilidade  |
 | ------------------- | ------------------- |
-| Index              | Ponto de partida para uma aplicação em React. Arquivo que será referenciado pelo HTML.                            |
-| App                | Este componente encapsula toda a aplicação em React. O componente de rotas fica dentro do App.                    |
-| Routes             | Realiza a gestão das rotas disponibilizadas pela aplicação. Mapeia cada url a um componente para ser usado no App |
-| Store              | Módulo que encapsula o Redux na aplicação.                                                                        |
-| Index(Store)       | Cria uma store do redux utilizando os reducers.                                                                   |
-| Reducer            | Contém o reducer da aplicação além de conter o estado global inicial da aplicação.                                |
-| Home               |  Componente responsável pela renderização da página inicial da aplicação                                          |
+| [Index](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/index.js)              | Ponto de partida para uma aplicação em React. Arquivo que será referenciado pelo HTML.                            |
+| [App](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/App.js)                | Este componente encapsula toda a aplicação em React. O componente de rotas fica dentro do App.                    |
+| [Routes](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/routes.js)             | Realiza a gestão das rotas disponibilizadas pela aplicação. Mapeia cada url a um componente para ser usado no App |
+| [Store](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/store)              | Módulo que encapsula o Redux na aplicação.                                                                        |
+| [Index (Store)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/store/index.js)       | Cria uma store do redux utilizando os reducers.                                                                   |
+| [Reducer](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Front-end/src/store/reducer.js)            | Contém o reducer da aplicação além de conter o estado global inicial da aplicação.                                |
+| Home               | Componente responsável pela renderização da página inicial da aplicação                                          |
 | Perfil             | Componente responsável pela edição, visualização e criação de perfis                                              |
 | Atividades         | Componente responsável pela criação, edição e visualização de atividades                                          |
 | Disciplinas        | Componente responsável pela criação, edição e visualização de disciplinas                                         |
 | Login              | Componente responsável pela efetivação do login do usuário                                                        |
-| Cypress            | Componente que contém os testes da aplicação, de modo a garantir seu funcionamento.                               |
+| [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)           | Componente que contém os testes da aplicação, de modo a garantir seu funcionamento.                               |
