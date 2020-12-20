@@ -28,8 +28,8 @@ Para entender melhor a função de cada um desse módulos, observe a tabela de r
 |       [disciplinasController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/disciplinasController.js)        |  Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Disciplinas.js), com o objetivo de realizar transações no banco de dados.                   |
 |       [atividadesController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/atividadesController.js)        |   Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Atividades.js), com o objetivo de realizar transações no banco de dados.                  |
 |       [Usuarios](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Usuarios.js)        |  Representa a entidade "Usuarios" no banco de dados.                   |       [Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Perfil.js)
-|       [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Disciplinas.js)
-|       [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Atividades.js)
+|       [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Disciplinas.js) | Representa a entidade "Disciplinas" no banco de dados.
+|       [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Atividades.js) | Representa a entidade "Atividades" no banco de dados.
 
 ### Front-end
 
