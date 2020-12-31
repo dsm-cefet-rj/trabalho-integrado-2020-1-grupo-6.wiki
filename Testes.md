@@ -1,3 +1,15 @@
+# Sumário
+- [Sumário](#sumário)
+- [Sobre](#sobre)
+- [Performance](#performance)
+- [Segurança](#segurança)
+  - [Broken Authentication](#broken-authentication)
+  - [Sensitive Data Exposure](#sensitive-data-exposure)
+  - [Broken Access Control](#broken-access-control)
+  - [Using Components with Known Vulnerabilities](#using-components-with-known-vulnerabilities)
+    - [Relatório de dependências](#relatório-de-dependências)
+- [Usabilidade](#usabilidade)
+
 # Sobre
 Essa página busca relatar o resultado dos testes de performance, segurança e usabilidade da aplicação.
 
@@ -44,6 +56,23 @@ As vulnerabilidades da tabela a seguir estão relacionadas ao controle de acesso
 |       Acesso da API sem acesso de controle       |           Sim           |                  No estado atual da aplicação, não há controle de acesso no backend.                  | Controle de acesso precisa ser feito no backend. |
 
 ## [Using Components with Known Vulnerabilities](https://owasp.org/www-project-top-ten/2017/A9_2017-Using_Components_with_Known_Vulnerabilities)
-As vulnerabilidades da tabela a seguir estão relacionadas a utilização de terceiros com vulnerabilidades conhecidas.
+As vulnerabilidades das tabelas a seguir estão relacionadas a utilização de terceiros com vulnerabilidades conhecidas.
+
+|                                          Vulnerabilidade                                          | Encontrada na Aplicação |                                                          Detalhes                                                         |                        Solução                        |
+|:-------------------------------------------------------------------------------------------------:|:-----------------------:|:-------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------:|
+|                            Desconhecimento das dependências do projeto                            |           Não           |                        O package-lock e yarn-lock do projeto disponibiliza todas essas informações                        |                       Resolvido.                      |
+|                  Dependências desatualizadas, não suportadas e/ou descontinuadas                  |           Sim           |                                          Informações detalhadas na tabela abaixo.                                         | Atualizar ou não utilizar dependências problemáticas. |
+|                        Não escaneamento e monitoramento de vulnerabilidades                       |           Não           |                                       A equipe de testes está fazendo esse trabalho.                                      |                       Resolvido.                      |
+|             Não manutenção e atualização em intervalos para resolver/verificar riscos             |           Não           |                                A aplicação ainda está em faze de desenvolvimento e testes.                                |                       Resolvido.                      |
+| Desenvolvedores não verificam a compatibilidade de todos os componentes e bibliotecas modificadas |           Sim           | A equipe de desenvolvedores é pequena, isso impossibilita a checagem e monitoramento de todas as dependências do projeto. |               Aumentar a equipe de PSW.               |
+
+### Relatório de dependências
+Foram verificadas e escanedas um total de 2527 dependências no frontend e 261 dependências no backend, como a lista é muito longa, ela se encontra separada em dois arquivos. Eles podem ser acessados com esse [link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/docs/Testes/dependencias).
+
+| Dependência | Ameaça |                     Local                    |                   Detalhes                   |       Solução      | Fonte                                         |
+|:-----------:|--------|:--------------------------------------------:|:--------------------------------------------:|:------------------:|-----------------------------------------------|
+|     ini     | Baixa  |       Frontend, dependência do cypress       | Invasor pode poluir o protótipo da aplicação |   Atualizar o ini  | [1589](https://www.npmjs.com/advisories/1589) |
+|     ini     | Baixa  |    Frontend, dependência do react-scripts    | Invasor pode poluir o protótipo da aplicação |   Atualizar o ini  | [1589](https://www.npmjs.com/advisories/1589) |
+|    lodash   | Baixa  | Frontend, dependência do check-code-coverage | Invasor pode poluir o protótipo da aplicação | Atualizar o lodash | [1523](https://www.npmjs.com/advisories/1523) |
 
 # Usabilidade 
