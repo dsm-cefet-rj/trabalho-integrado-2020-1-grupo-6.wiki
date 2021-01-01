@@ -2,18 +2,24 @@
 - [Sumário](#sumário)
 - [Sobre](#sobre)
 - [Performance](#performance)
+  - [Issues de Performance](#issues-de-performance)
 - [Segurança](#segurança)
   - [Broken Authentication](#broken-authentication)
   - [Sensitive Data Exposure](#sensitive-data-exposure)
   - [Broken Access Control](#broken-access-control)
   - [Using Components with Known Vulnerabilities](#using-components-with-known-vulnerabilities)
     - [Relatório de dependências](#relatório-de-dependências)
+  - [Issues de Segurança](#issues-de-segurança)
 - [Usabilidade](#usabilidade)
+  - [Issues de Usabilidade](#issues-de-usabilidade)
 
 # Sobre
 Essa página busca relatar o resultado dos testes de performance, segurança e usabilidade da aplicação.
 
 # Performance
+Os testes de performance nessa aplicação serão feitos com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação e também será feito um teste com 1000 registros em cada collection.
+
+## Issues de Performance
 
 # Segurança
 Os testes de segurança dessa aplicação tem como base os documentos da [OWASP-10](https://owasp.org/www-project-top-ten/). Dos 10 riscos abordados na documentação, 4 são abordados e verificados (Broken Authentication, Sensitive data exposure
@@ -75,4 +81,36 @@ Foram verificadas e escanedas um total de 2527 dependências no frontend e 261 d
 |     ini     | Baixa  |    Frontend, dependência do react-scripts    | Invasor pode poluir o protótipo da aplicação |   Atualizar o ini  | [1589](https://www.npmjs.com/advisories/1589) |
 |    lodash   | Baixa  | Frontend, dependência do check-code-coverage | Invasor pode poluir o protótipo da aplicação | Atualizar o lodash | [1523](https://www.npmjs.com/advisories/1523) |
 
-# Usabilidade 
+## Issues de Segurança
+
+1. [Issue - 143](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/143)
+2. [Issue - 144](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/144)
+3. [Issue - 145](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/145)
+4. [Issue - 146](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/146)
+5. [Issue - 147](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/147)
+6. [Issue - 148](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/148)
+7. [Issue - 149](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/149)
+8. [Issue - 150](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/150)
+9. [Issue - 151](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/151)
+10. [Issue - 152](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/152)
+11. [Issue - 153](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/153)
+12. [Issue - 154](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/154)
+13. [Issue - 155](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/155)
+
+# Usabilidade
+
+Os testes de usabilidade dessa aplicação tem como base [as 10 heurísticas de Nielsen](https://www.nngroup.com/articles/ten-usability-heuristics/).
+
+## Issues de Usabilidade
+Issues baseadas nas 10 heurísticas:
+
+1. [Issue - 133](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/133)
+2. [Issue - 134](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/134)
+3. [Issue - 135](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/135)
+4. [Issue - 136](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/136)
+5. [Issue - 137](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/137)
+6. [Issue - 138](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/138)
+7. [Issue - 139](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/139)
+8. [Issue - 140](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/140)
+9. [Issue - 141](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/141)
+10. [Issue - 142](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/142)
