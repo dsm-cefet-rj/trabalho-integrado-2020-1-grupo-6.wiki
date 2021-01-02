@@ -52,6 +52,11 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | Login              | Componente responsável pela efetivação do login do usuário                                                        |
 | [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)           | Componente que contém os testes da aplicação, de modo a garantir seu funcionamento.                               |
 
+### Diagrama completo
+
+O diagrama da arquitetura To be completa pode ser visualizado abaixo:
+
+![Arquitetura To be completa](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is-To%20be%20Completo%20(3).png)
 
 ### Diagrama de Comunicação
 
