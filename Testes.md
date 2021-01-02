@@ -25,6 +25,15 @@ Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
 
 ****[Página de cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_perf.pdf)
 
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |98          |
+|Acessibilidade    |84          |
+|Melhores práticas |100         |
+|SEO               |100         |
+
+
+
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_lh.JPG)
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
