@@ -72,7 +72,20 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |:------------------------------------------------------------------:|:------------------------------|
 | Elementos de form não têm os labels associados                     |`input#usuarioLogin.inputs_login`   `input#usuarioSenha.inputs_login`|      
 
+* Página Inicial: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/home_perf.pdf)
 
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |98          |
+|Acessibilidade    |100          |
+|Melhores práticas |100         |
+|SEO               |100         |
+
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            |
+|:------------------------------------------------------------------:|
+| Remover código JavaScript não utilizado                            |
                                                       
 
 
