@@ -15,8 +15,19 @@
 
 ​	A arquitetura do Back-end continua dessa forma:
 
-![Arquitetura To Be Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_backend%20(1).png)
+![Arquitetura To Be Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is-Back-end.png)
 
+
+|       Módulo        |   Responsabilidade  |
+| ------------------- | ------------------- |
+|       [Server](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/server.js)| Ponto de partida do Back-end. É nesse arquivo que é feita a conexão com o MongoDB. Esse arquivo inicia o App Express e inclui o arquivo de rotas.|
+|       [Routes](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/routes/index.js)      | Esse módulo faz a gestão das possíveis rotas disponibilizadas pela aplicação, interagindo com a camada de Controllers para realizar as transações necessárias.                  |
+|       [usuariosController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/usuariosController.js)        |  Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Usuario](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Usuarios.js), com o objetivo de realizar transações no banco de dados.                   |
+|       [disciplinasController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/disciplinasController.js)        |  Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Disciplinas.js), com o objetivo de realizar transações no banco de dados.                   |
+|       [atividadesController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/atividadesController.js)        |   Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Atividades.js), com o objetivo de realizar transações no banco de dados.                  |
+|       [Usuarios](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Usuarios.js)        |  Representa a entidade "Usuarios" no banco de dados.                   |       [Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Perfil.js)
+|       [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Disciplinas.js) | Representa a entidade "Disciplinas" no banco de dados.
+|       [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Atividades.js) | Representa a entidade "Atividades" no banco de dados.
 
 ### Front-end
 
@@ -38,3 +49,10 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | Disciplinas        | Componente responsável pela criação, edição e visualização de disciplinas                                         |
 | Login              | Componente responsável pela efetivação do login do usuário                                                        |
 | [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)           | Componente que contém os testes da aplicação, de modo a garantir seu funcionamento.                               |
+
+
+### Diagrama de Comunicação
+
+O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. O caso de uso escolhido no diagrama abaixo é o "Adicionar disciplina".
+
+![Diagrama de comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_comunicacao.png)
