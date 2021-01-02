@@ -43,6 +43,13 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Remover módulos duplicados                                         |
 | Evitar o envio de legado de Javascript para navegadores modernos   |
 
+|Oportunidades de melhoria de acessibilidade                         |Elementos com falha            |
+|:------------------------------------------------------------------:|:------------------------------|
+| Elementos de form não têm os labels associados                     |`input#usuarioLogin.inputs_login`   `input#usuarioSenha.inputs_login`|      
+
+
+                                                      
+
 
 
 
