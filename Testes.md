@@ -17,9 +17,15 @@
 Essa página busca relatar o resultado dos testes de performance, segurança e usabilidade da aplicação.
 
 # Performance
-Os testes de performance nessa aplicação serão feitos com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação e também será feito um teste com 1000 registros em cada collection.
+Os testes de performance nessa aplicação serão feitos com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação e também será feito um teste de performance utilizando a ferramenta JMeter simulando a utilização das principais funcionalidades da aplicação por 1100 usuários simultâneos.
+
+## Teste de performance com JMeter
 
 [Gráfico de resultados do teste de carga com 1100 usuários simultâneos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
+
+**Resultados do teste da utilização da aplicação por 1100 usuários simultâneos:**
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summary-report-table.JPG)
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
 
@@ -42,12 +48,8 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Evitar o envio de legado de Javascript para navegadores modernos   |
 |Fornecer uma política de cache para os recursos estáticos           |
 
-|Oportunidades de melhoria de acessibilidade                         |Elementos com falha            |
-|:------------------------------------------------------------------:|:------------------------------|
-| Elementos de form não têm os labels associados                     |`input#nomeCompleto.inputs_cadastro input#nomeUsuario.inputs_cadastro input#nomeCurso.inputs_cadastro input#senhaUsuario.inputs_cadastro input#confirmaSenhaUsuario.inputs_cadastro`|      
 
-
-* Página de Login: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
+**Página de Login**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -66,11 +68,8 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Remover código JavaScript não utilizado                            |
 | Remover módulos duplicados                                         |
 | Evitar o envio de legado de Javascript para navegadores modernos   |
-|Fornecer uma política de cache para os recursos estáticos           |
-
-|Oportunidades de melhoria de acessibilidade                         |Elementos com falha            |
-|:------------------------------------------------------------------:|:------------------------------|
-| Elementos de form não têm os labels associados                     |`input#usuarioLogin.inputs_login`   `input#usuarioSenha.inputs_login`|      
+|Fornecer uma política de cache eficiente para os recursos estáticos |
+    
 
 **Página Inicial**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/home_perf.pdf)
 
@@ -87,7 +86,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |:------------------------------------------------------------------:|
 | Remover código JavaScript não utilizado                            |
 
-** Página Criar Disciplina**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/adddisc_perf.pdf)
+**Página Criar Disciplina**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/adddisc_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -102,12 +101,40 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |:------------------------------------------------------------------:|
 | Remover código JavaScript não utilizado         
                                                       
-|Oportunidades de melhoria de acessibilidade                         |Elementos com falha            |
-|:------------------------------------------------------------------:|:------------------------------|
-| Elementos de form não têm os labels associados                     |`input#nomeDisciplina.inputsCriarDisciplina` `input#periodoDisciplina.inputsCriarDisciplina` `input#horarioDisciplina.inputsCriarDisciplina` `input#localDisciplina.inputsCriarDisciplina`
-`input#nomeProfessorDisciplina.inputsCriarDisciplina` `input#materialDisciplina.inputsCriarDisciplina` `select#status`|      
+
+**Página Listar Disciplinas**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listdisc_perf.pdf)
+
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |98          |
+|Acessibilidade    |82          |
+|Melhores práticas |100         |
+|SEO               |100         |
 
 
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            |
+|:------------------------------------------------------------------:|
+|Fornecer uma política de cache eficiente para os recursos estáticos |       
+                                                      
+     
+
+**Página Criar Atividade**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/addatv_perf.pdf)
+
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |98          |
+|Acessibilidade    |82          |
+|Melhores práticas |100         |
+|SEO               |100         |
+
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            |
+|:------------------------------------------------------------------:|
+|Remover código JavaScript não utilizado                             |       
+|Minificar JavaScript                                                |
+                                                      
 
 
 
