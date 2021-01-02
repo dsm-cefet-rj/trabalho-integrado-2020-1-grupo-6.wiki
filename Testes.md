@@ -51,7 +51,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Fornecer uma política de cache para os recursos estáticos           |
 
 
-[**Página de Login**](Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
+[**Página de Login**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -61,8 +61,6 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |SEO               |100         |
 
 
-
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_lh.JPG)
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Oportunidades de melhoria de performance                            |
