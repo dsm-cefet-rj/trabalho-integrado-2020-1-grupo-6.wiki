@@ -31,6 +31,8 @@
 
 ### Front-end
 
+Uma mudança que sugerimos é que, os arquivos dos componentes, por exemplo o componente de [Atividades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/0e76b3bbefda5a5f033e38d08b93c1eb4d449d80/Front-end/src/pages/Atividades/index.js), que não tenha o nome de index.js, e sim um nome que represente o que o componente faz.
+
 ![Arquitetura To Be Front-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_front_end_to_be.png)
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo: 
