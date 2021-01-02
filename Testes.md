@@ -29,18 +29,19 @@ Para realização do teste de performance com a ferramente JMeter, foi projetado
 * Definição de variáveis de usuário com resultados aleatórios para cada acesso realizado.
 
 [**Gráfico de resultados do teste de carga com 1100 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.png)
 
 O número total de amostras enviadas ao servidor foi de 13200 (em preto).
 
 A média do número total de amostras enviadas ao servidor foi de 1085 (em azul).
 
 O desvio-padrão em tempo real de saída foi de 1245 (em vermelho).
+
 A taxa de throughput (número de requisições que o servidor processou por minuto) foi de 36,942 por minuto (em verde).
 
 **Resultados do teste da utilização da aplicação por 1100 usuários simultâneos:**
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summary-report-table.JPG)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summary-report-table.png)
 
 Os resultados demonstram comportamento com performance adequada para a quantidade de acessos simulada. 
 
