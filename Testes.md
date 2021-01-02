@@ -21,16 +21,18 @@ Os testes de performance nessa aplicação serão feitos com a ferramenta [light
 
 ## Teste de performance com JMeter
 
-[Gráfico de resultados do teste de carga com 1100 usuários simultâneos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
+[**Gráfico de resultados do teste de carga com 1100 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
 
 **Resultados do teste da utilização da aplicação por 1100 usuários simultâneos:**
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summary-report-table.JPG)
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
+
 
 Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
-****[Página de Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro1_perf.pdf)
+
+[**Página de Cadastro**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro1_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -49,7 +51,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Fornecer uma política de cache para os recursos estáticos           |
 
 
-**Página de Login**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
+[**Página de Login**](Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -71,7 +73,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Fornecer uma política de cache eficiente para os recursos estáticos |
     
 
-**Página Inicial**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/home_perf.pdf)
+[**Página Inicial**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/home_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -86,7 +88,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |:------------------------------------------------------------------:|
 | Remover código JavaScript não utilizado                            |
 
-**Página Criar Disciplina**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/adddisc_perf.pdf)
+[**Página Criar Disciplina**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/adddisc_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -102,7 +104,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Remover código JavaScript não utilizado         
                                                       
 
-**Página Listar Disciplinas**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listdisc_perf.pdf)
+[**Página Listar Disciplinas**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listdisc_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -119,7 +121,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
                                                       
      
 
-**Página Criar Atividade**: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/addatv_perf.pdf)
+[**Página Criar Atividade**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/addatv_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
