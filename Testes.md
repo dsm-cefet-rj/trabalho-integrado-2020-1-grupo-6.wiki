@@ -20,11 +20,24 @@ Essa página busca relatar o resultado dos testes de performance, segurança e u
 Os testes de performance nessa aplicação serão feitos com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação e também será feito um teste com 1000 registros em cada collection.
 
 [Gráfico de resultados do teste de carga com 1100 usuários simultâneos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
+
 Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
 
-**[Página de cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_perf.pdf)
+****[Página de cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_perf.pdf)
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_lh.JPG)
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            |
+|:------------------------------------------------------------------:|
+| Remover código JavaScript não utilizado                            |
+| Remover módulos duplicados                                         |
+| Evitar o envio de legado de Javascript para navegadores modernos   |
+
+
+
+
+
 
 
 ## Issues de Performance
