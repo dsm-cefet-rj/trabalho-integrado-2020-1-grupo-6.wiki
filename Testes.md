@@ -21,9 +21,33 @@ Os testes de performance nessa aplicação serão feitos com a ferramenta [light
 
 [Gráfico de resultados do teste de carga com 1100 usuários simultâneos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
 
-Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
 
-****[Página de cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro_perf.pdf)
+Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
+****[Página de Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro1_perf.pdf)
+
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |96          |
+|Acessibilidade    |82          |
+|Melhores práticas |100         |
+|SEO               |100         |
+
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            |
+|:------------------------------------------------------------------:|
+| Remover código JavaScript não utilizado                            |
+| Remover módulos duplicados                                         |
+| Evitar o envio de legado de Javascript para navegadores modernos   |
+|Fornecer uma política de cache para os recursos estáticos           |
+
+|Oportunidades de melhoria de acessibilidade                         |Elementos com falha            |
+|:------------------------------------------------------------------:|:------------------------------|
+| Elementos de form não têm os labels associados                     |`input#nomeCompleto.inputs_cadastro input#nomeUsuario.inputs_cadastro input#nomeCurso.inputs_cadastro input#senhaUsuario.inputs_cadastro input#confirmaSenhaUsuario.inputs_cadastro`|      
+
+
+* Página de Login: [(Relatório)](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
@@ -42,6 +66,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Remover código JavaScript não utilizado                            |
 | Remover módulos duplicados                                         |
 | Evitar o envio de legado de Javascript para navegadores modernos   |
+|Fornecer uma política de cache para os recursos estáticos           |
 
 |Oportunidades de melhoria de acessibilidade                         |Elementos com falha            |
 |:------------------------------------------------------------------:|:------------------------------|
