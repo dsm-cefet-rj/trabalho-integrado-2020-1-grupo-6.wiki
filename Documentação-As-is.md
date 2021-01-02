@@ -17,12 +17,13 @@
 
 ​	A arquitetura do Back-end fica dessa forma:
 
-![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_backend%20(1).png)
+![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is-Back-end.png)
 
 Para entender melhor a função de cada um desse módulos, observe a tabela de responsabilidades abaixo:
 
 |       Módulo        |   Responsabilidade  |
 | ------------------- | ------------------- |
+|       [Server](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/server.js)| Ponto de partida do Back-end. É nesse arquivo que é feita a conexão com o MongoDB. Esse arquivo inicia o App Express e inclui o arquivo de rotas.|
 |       [Routes](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/routes/index.js)      | Esse módulo faz a gestão das possíveis rotas disponibilizadas pela aplicação, interagindo com a camada de Controllers para realizar as transações necessárias.                  |
 |       [usuariosController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/usuariosController.js)        |  Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Usuario](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Usuarios.js), com o objetivo de realizar transações no banco de dados.                   |
 |       [disciplinasController](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/controllers/disciplinasController.js)        |  Módulo que interage com a camada de Models da aplicação,especificamente com o módulo [Disciplinas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/Back-end/src/models/Disciplinas.js), com o objetivo de realizar transações no banco de dados.                   |
