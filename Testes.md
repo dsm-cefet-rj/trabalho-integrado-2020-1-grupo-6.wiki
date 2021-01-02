@@ -21,6 +21,13 @@ Os testes de performance nessa aplicação serão feitos com a ferramenta [light
 
 ## Teste de performance com JMeter
 
+Para realização do teste de performance com a ferramente JMeter, foi projetado plano de teste com a seguinte configuração:
+* Number of Threads(users): 1100
+* Ramp-up period (seconds): 1
+* Loop-count: 1
+* Usuários diferentes a cada iteração
+* Definição de variáveis de usuário com resultados aleatórios para cada acesso realizado.
+
 [**Gráfico de resultados do teste de carga com 1100 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
 
@@ -28,8 +35,10 @@ Os testes de performance nessa aplicação serão feitos com a ferramenta [light
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summary-report-table.JPG)
 
+Os resultados demonstram comportamento com performance adequada para a quantidade de acessos simulada. 
 
 
+## Teste de performance com Lighthouse
 Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
 
 [**Página de Cadastro**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/cadastro1_perf.pdf)
@@ -135,7 +144,24 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Remover código JavaScript não utilizado                             |       
 |Minificar JavaScript                                                |
                                                       
+[**Página Listar Atividades**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listatv_perf.pdf)
 
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |98          |
+|Acessibilidade    |81          |
+|Melhores práticas |100         |
+|SEO               |100         |
+
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            |
+|:------------------------------------------------------------------:|
+| Remover código JavaScript não utilizado                            |
+| Remover módulos duplicados                                         |
+| Evitar o envio de legado de Javascript para navegadores modernos   |       
+                                                      
+     
 
 
 
