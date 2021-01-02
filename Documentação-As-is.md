@@ -61,6 +61,12 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [VerDisciplina](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages/VerDisciplina) | Componente utilizado para o usuário ver as informações de uma disciplina e as atividades relacionadas a essa disciplina|
 |  [Cypress](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/cypress)   | Módulo de testes |
 
+### Diagrama completo
+
+A arquitetura completa da aplicação pode ser observada no diagrama abaixo. A comunicação entre o Front-end e Back-end acontece através de chamadas HTTP. As chamadas HTTP são iniciadas de dentro dos próprios componentes que ficam dentro de [Pages](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages).
+
+![Arquitetura as is completa](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is.png)
+
 ### Diagrama de Comunicação
 
 O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. O caso de uso escolhido no diagrama abaixo é o "Adicionar disciplina".
