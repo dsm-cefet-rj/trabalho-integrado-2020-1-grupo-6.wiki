@@ -2,6 +2,8 @@
 - [Sumário](#sumário)
 - [Sobre](#sobre)
 - [Performance](#performance)
+  -[Teste de performance com JMeter](##Teste-de-performance-com-JMeter)
+  -[Teste de performance com Lighthouse](##Teste-de-performance-com-Lighthouse)
   - [Issues de Performance](#issues-de-performance)
 - [Segurança](#segurança)
   - [Broken Authentication](#broken-authentication)
@@ -17,7 +19,7 @@
 Essa página busca relatar o resultado dos testes de performance, segurança e usabilidade da aplicação.
 
 # Performance
-Os testes de performance nessa aplicação serão feitos com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação e também será feito um teste de performance utilizando a ferramenta JMeter simulando a utilização das principais funcionalidades da aplicação por 1100 usuários simultâneos.
+Os testes de performance nessa aplicação foram realizados com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação, bem como foi utilizada a ferramenta JMeter para simular a utilização das principais funcionalidades da aplicação por 1100 usuários simultâneos.
 
 ## Teste de performance com JMeter
 
