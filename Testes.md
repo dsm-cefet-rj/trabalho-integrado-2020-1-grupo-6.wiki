@@ -167,6 +167,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 
 
 ## Issues de Performance
+Não foram detectados issues de performance, apenas recomendações para melhorar o desempenho da aplicação.
 
 # Segurança
 Os testes de segurança dessa aplicação tem como base os documentos da [OWASP-10](https://owasp.org/www-project-top-ten/). Dos 10 riscos abordados na documentação, 4 são abordados e verificados (Broken Authentication, Sensitive data exposure
