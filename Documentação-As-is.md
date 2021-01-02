@@ -33,7 +33,7 @@ Para entender melhor a função de cada um desse módulos, observe a tabela de r
 
 ### Front-end
 
-![Arquitetura As Is Front-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/front_end_diagrama_pacotes.png)
+![Arquitetura As Is Front-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/b8294e51ce5748074e566feaabacabbaaff48975/docs/Aps/Diagrama%20As%20Is-Front-end%20(1).png)
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo: 
 
