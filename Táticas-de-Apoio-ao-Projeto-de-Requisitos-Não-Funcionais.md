@@ -1,7 +1,8 @@
 # Táticas de Apoio ao Projeto de Requisitos Não Funcionais
 
 ## Propostas para Performance:
-- Otimizar o processamento repetido
+- Otimizar o processamento removendo códigos repetidos
+- Reduzir o tempo de espera em tarefas de consulta por meio de processamento assíncrono
 
 ## Propostas para Segurança:
 - Aplicar princípios de segurança reconhecidos
