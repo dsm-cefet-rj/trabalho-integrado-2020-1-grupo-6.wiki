@@ -17,7 +17,7 @@
 
 ​	A arquitetura do Back-end fica dessa forma:
 
-![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is-Back-end.png)
+![Arquitetura As Is Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/46525bf8026b18f7bd5d0af29c52fbccc73d36c1/docs/Aps/Diagrama%20As%20Is-Back-end%20(1).png)
 
 Para entender melhor a função de cada um desse módulos, observe a tabela de responsabilidades abaixo:
 
@@ -66,7 +66,7 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 
 A arquitetura completa da aplicação pode ser observada no diagrama abaixo. A comunicação entre o Front-end e Back-end acontece através de chamadas HTTP. As chamadas HTTP são iniciadas de dentro dos próprios componentes que ficam dentro de [Pages](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/tree/main/Front-end/src/pages).
 
-![Arquitetura as is completa](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is.png)
+![Arquitetura as is completa](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/46525bf8026b18f7bd5d0af29c52fbccc73d36c1/docs/Aps/Diagrama%20As%20Is-as%20is%20Completo.png)
 
 ### Diagrama de Comunicação
 
