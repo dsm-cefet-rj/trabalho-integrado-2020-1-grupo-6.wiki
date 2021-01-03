@@ -60,6 +60,7 @@ O diagrama da arquitetura To be completa pode ser visualizado abaixo:
 
 ### Diagrama de Comunicação
 
-O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. O caso de uso escolhido no diagrama abaixo é o "Adicionar disciplina".
+O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. Os casos de uso escolhidos nos diagramas abaixo foram "adicionar usuario" e "Adicionar disciplina".
 
 ![Diagrama de comunicação 1](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama_comunicação-criar_usuario.png)
+![Diagrama de comunicação 2](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama_comunicação-criar_disciplina.png)
