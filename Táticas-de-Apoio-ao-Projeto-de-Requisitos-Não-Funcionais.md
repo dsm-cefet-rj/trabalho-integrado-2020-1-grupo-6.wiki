@@ -21,3 +21,6 @@
 ## Propostas para Usabilidade:
 **Usar conceitos de interação homem-computador**
 * Considerar as capacidades do usuário, evitar o uso interfaces excessivamente complexas, evitar um único tipo de acesso do usuário, criar sistemas baseados em necessidades
+
+## Propostas para Confiabilidade:
+* Selecionar hardware tolerante a falhas, use clusters de alta disponibilidade, aplique soluções de disponibilidade de software, selecione ou crie software tolerante a falhas, permita a replicação de componentes, identifique soluções de backup e recuperação de dados.
