@@ -15,7 +15,7 @@
 
 ​	A arquitetura do Back-end continua dessa forma:
 
-![Arquitetura To Be Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is-Back-end.png)
+![Arquitetura To Be Back-end](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/46525bf8026b18f7bd5d0af29c52fbccc73d36c1/docs/Aps/Diagrama%20As%20Is-Back-end%20(1).png)
 
 
 |       Módulo        |   Responsabilidade  |
@@ -56,7 +56,7 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 
 O diagrama da arquitetura To be completa pode ser visualizado abaixo:
 
-![Arquitetura To be completa](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/Diagrama%20As%20Is-To%20be%20Completo%20(3).png)
+![Arquitetura To be completa](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/46525bf8026b18f7bd5d0af29c52fbccc73d36c1/docs/Aps/Diagrama%20As%20Is-To%20be%20Completo%20(4).png)
 
 ### Diagrama de Comunicação
 
