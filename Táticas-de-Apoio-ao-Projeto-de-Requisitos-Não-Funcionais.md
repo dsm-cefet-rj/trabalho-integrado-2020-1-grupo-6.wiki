@@ -1,3 +1,5 @@
-## Táticas de Apoio ao Projeto de Requisitos Não Funcionais
+# Táticas de Apoio ao Projeto de Requisitos Não Funcionais
 
-# Propostas para Segurança:
+## Propostas para Performance:
+
+## Propostas para Segurança:
