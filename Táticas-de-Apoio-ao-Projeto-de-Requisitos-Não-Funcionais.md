@@ -19,5 +19,5 @@
 * Tática responsável por garantir a implementação de login em todas as rotas.
 
 ## Propostas para Usabilidade:
-** Usar conceitos de interação homem-computador 
+**Usar conceitos de interação homem-computador**
 * Considerar as capacidades do usuário, evitar o uso interfaces excessivamente complexas, evitar um único tipo de acesso do usuário, criar sistemas baseados em necessidades
