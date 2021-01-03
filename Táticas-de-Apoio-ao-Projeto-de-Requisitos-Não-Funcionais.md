@@ -14,7 +14,7 @@
 
 * Tática responsável por garantir que um mesmo id não esteja em mais de uma sessão simultaneamente, de modo a prevenir ataques de força bruta.
 
-** Authorize Access **
+**Authorize Access**
 
 * Tática responsável por garantir a implementação de login em todas as rotas.
 
