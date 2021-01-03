@@ -1,8 +1,8 @@
 # Táticas de Apoio ao Projeto de Requisitos Não Funcionais
 
 ## Propostas para Performance:
-- Otimizar o processamento removendo códigos repetidos
-- Reduzir o tempo de espera em tarefas de consulta por meio de processamento assíncrono
+** Otimizar o processamento removendo códigos repetidos
+** Reduzir o tempo de espera em tarefas de consulta por meio de processamento assíncrono
 
 ## Propostas para Segurança:
 
@@ -19,4 +19,5 @@
 * Tática responsável por garantir a implementação de login em todas as rotas.
 
 ## Propostas para Usabilidade:
-- Separação da interface do usuário do processamento funcional. Essa característica já está sendo atendida pelo sistema, pois o mesmo foi planejado com uma arquitetura do tipo cliente-servidor, dividindo a aplicação entre a interface e o processamento.
+** Usar conceitos de interação homem-computador 
+* Considerar as capacidades do usuário, evitar o uso interfaces excessivamente complexas, evitar um único tipo de acesso do usuário, criar sistemas baseados em necessidades
