@@ -70,6 +70,7 @@ A arquitetura completa da aplicação pode ser observada no diagrama abaixo. A c
 
 ### Diagrama de Comunicação
 
-O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. O caso de uso escolhido no diagrama abaixo é o "Adicionar disciplina".
+O diagrama de comunicação tem como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. Os casos de uso escolhidos nos diagramas abaixo são "Adicionar Usuario" e "Adicionar disciplina".
 
-![Diagrama de comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/diagrama_comunicacao.png)
+![Diagrama de comunicação 1](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/AS_IS-Diagrama_comunica%C3%A7%C3%A3o-criar_usuario.png)
+![Diagrama de comunicação 2](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Aps/AS-IS-Diagrama_comunicação-criar_disciplina.png)
