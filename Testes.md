@@ -4,7 +4,6 @@
 - [Performance](#performance)
   - [Teste de performance com JMeter](#teste-de-performance-com-jmeter)
   - [Teste de performance com Lighthouse](##teste-de-performance-com-lighthouse)
-  - [Issues de Performance](#issues-de-performance)
 - [Segurança](#segurança)
   - [Broken Authentication](#broken-authentication)
   - [Sensitive Data Exposure](#sensitive-data-exposure)
@@ -44,13 +43,13 @@ Para realização do teste de performance com a ferramente JMeter, foi projetado
 * A mediana (número que divide as amostras em duas metades iguais) foi de 1231 (em roxo).
 
 
-**Resultados do teste da utilização da aplicação por 1001 usuários simultâneos:**
+[**Resultados do teste da utilização da aplicação por 1001 usuários simultâneos:**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summaryreport-1001.png)
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summaryreport-1001.png)
 
 As taxas de erro ficaram abaixo de 5%, considerando todas as funcionalidades testadas. Os resultados demonstram comportamento com performance adequada para a quantidade de acessos simulada. 
 
-* **Grafo de Tempo de Resposta**
+[**Grafo de Tempo de Resposta**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/responsetimegraph.png)
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/responsetimegraph.png)
 
@@ -160,12 +159,6 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Minificar JavaScript                                                |0.16                                          |     
                                                       
      
-
-
-
-
-## Issues de Performance
-Não foram detectados issues de performance, apenas recomendações para melhorar o desempenho da aplicação.
 
 # Segurança
 Os testes de segurança dessa aplicação tem como base os documentos da [OWASP-10](https://owasp.org/www-project-top-ten/). Dos 10 riscos abordados na documentação, 4 são abordados e verificados (Broken Authentication, Sensitive data exposure
