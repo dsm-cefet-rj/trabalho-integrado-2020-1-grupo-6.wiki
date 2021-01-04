@@ -58,10 +58,7 @@ Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
-|Performance       |96          |
-|Acessibilidade    |82          |
-|Melhores práticas |100         |
-|SEO               |100         |
+|Performance       |98          |
 
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
@@ -70,7 +67,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Remover código JavaScript não utilizado                            |
 | Remover módulos duplicados                                         |
 | Evitar o envio de legado de Javascript para navegadores modernos   |
-|Fornecer uma política de cache para os recursos estáticos           |
+
 
 
 [**Página de Login**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/login_perf.pdf)
