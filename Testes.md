@@ -78,9 +78,18 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Critério          |Nota        |
 |:------------:    |:-----------|
 |Performance       |98          |
-|Acessibilidade    |84          |
-|Melhores práticas |100         |
-|SEO               |100         |
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            | Estimativa de tempo economizado (em segundos)|
+|:------------------------------------------------------------------:|:---------------------------------------------|
+|Remover código JavaScript não utilizado                             |0.16                                          |
+    
+
+[**Página Inicial**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/home_perf.pdf)
+
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |99          |
 
 
 
@@ -90,23 +99,6 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 | Remover código JavaScript não utilizado                            |
 | Remover módulos duplicados                                         |
 | Evitar o envio de legado de Javascript para navegadores modernos   |
-|Fornecer uma política de cache eficiente para os recursos estáticos |
-    
-
-[**Página Inicial**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/home_perf.pdf)
-
-|Critério          |Nota        |
-|:------------:    |:-----------|
-|Performance       |98          |
-|Acessibilidade    |100          |
-|Melhores práticas |100         |
-|SEO               |100         |
-
-
-Foram identificadas algumas oportunidades de melhoria de performance, a saber:
-|Oportunidades de melhoria de performance                            |
-|:------------------------------------------------------------------:|
-| Remover código JavaScript não utilizado                            |
 
 [**Página Criar Disciplina**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/adddisc_perf.pdf)
 
@@ -127,10 +119,7 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
-|Performance       |98          |
-|Acessibilidade    |82          |
-|Melhores práticas |100         |
-|SEO               |100         |
+|Performance       |99          |
 
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
