@@ -48,12 +48,13 @@ Para realização do teste de performance com a ferramente JMeter, foi projetado
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summaryreport-1001.png)
 
-Os resultados demonstram comportamento com performance adequada para a quantidade de acessos simulada. 
+As taxas de erro ficaram abaixo de 5%, considerando todas as funcionalidades testadas. Os resultados demonstram comportamento com performance adequada para a quantidade de acessos simulada. 
 
 * **Grafo de Tempo de Resposta**
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/responsetimegraph.png)
 
+As ações de inserção de atividade e disciplina no banco de dados tiveram maior tempo de resposta em comparação com as demais, o que era esperado, tendo em vista que há mais campos envolvidos.
 
 ## Teste de performance com Lighthouse
 Resultados dos indicadores de performance de acordo com a ferramenta lighthouse:
