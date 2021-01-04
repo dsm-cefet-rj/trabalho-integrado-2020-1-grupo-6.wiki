@@ -24,11 +24,11 @@ Os testes de performance nessa aplicação foram realizados com a ferramenta [li
 ## Teste de performance com JMeter
 
 Para realização do teste de performance com a ferramente JMeter, foi projetado plano de teste com a seguinte configuração:
-* Number of Threads(users): 1001
-* Ramp-up period (seconds): 1
-* Loop-count: 1
-* Usuários diferentes a cada iteração
-* Definição de variáveis de usuário com resultados aleatórios para cada acesso realizado.
+* Number of Threads(users): 1001;
+* Ramp-up period (seconds): 1;
+* Loop-count: 1;
+* Usuários diferentes a cada iteração;
+* Carga de arquivos .csv com mais de 1000 registros em cada collection;
 
 [**Gráfico de resultados do teste de carga com 1001 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/graf-result-1001.png)
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/graf-result-1001.png)
