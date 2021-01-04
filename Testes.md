@@ -112,16 +112,15 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
-|Performance       |96          |
-|Acessibilidade    |82          |
-|Melhores práticas |100         |
-|SEO               |100         |
+|Performance       |99          |
+
 
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
-|Oportunidades de melhoria de performance                            |
-|:------------------------------------------------------------------:|
-| Remover código JavaScript não utilizado         
+|Oportunidades de melhoria de performance                            | Estimativa de tempo economizado (em segundos)|
+|:------------------------------------------------------------------:|:---------------------------------------------|
+|Remover código JavaScript não utilizado                             |0.25                                          |
+|Minificar JavaScript                                                |0.17                                          |    
                                                       
 
 [**Página Listar Disciplinas**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listdisc_perf.pdf)
@@ -135,9 +134,11 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
-|Oportunidades de melhoria de performance                            |
-|:------------------------------------------------------------------:|
-|Fornecer uma política de cache eficiente para os recursos estáticos |       
+|Oportunidades de melhoria de performance                            | Estimativa de tempo economizado (em segundos)|
+|:------------------------------------------------------------------:|:---------------------------------------------|
+|Remover código JavaScript não utilizado                             |0.16                                          |
+|Minificar JavaScript                                                |0.16                                          |
+                   
                                                       
      
 
@@ -145,34 +146,27 @@ Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 
 |Critério          |Nota        |
 |:------------:    |:-----------|
-|Performance       |98          |
-|Acessibilidade    |82          |
-|Melhores práticas |100         |
-|SEO               |100         |
-
-
-Foram identificadas algumas oportunidades de melhoria de performance, a saber:
-|Oportunidades de melhoria de performance                            |
-|:------------------------------------------------------------------:|
-|Remover código JavaScript não utilizado                             |       
-|Minificar JavaScript                                                |
-                                                      
-[**Página Listar Atividades**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listatv_perf.pdf)
-
-|Critério          |Nota        |
-|:------------:    |:-----------|
-|Performance       |98          |
-|Acessibilidade    |81          |
-|Melhores práticas |100         |
-|SEO               |100         |
-
+|Performance       |99          |
 
 Foram identificadas algumas oportunidades de melhoria de performance, a saber:
 |Oportunidades de melhoria de performance                            |
 |:------------------------------------------------------------------:|
 | Remover código JavaScript não utilizado                            |
 | Remover módulos duplicados                                         |
-| Evitar o envio de legado de Javascript para navegadores modernos   |       
+| Evitar o envio de legado de Javascript para navegadores modernos   |
+                                                
+[**Página Listar Atividades**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/listatv_perf.pdf)
+
+|Critério          |Nota        |
+|:------------:    |:-----------|
+|Performance       |99          |
+
+
+Foram identificadas algumas oportunidades de melhoria de performance, a saber:
+|Oportunidades de melhoria de performance                            | Estimativa de tempo economizado (em segundos)|
+|:------------------------------------------------------------------:|:---------------------------------------------|
+|Remover código JavaScript não utilizado                             |0.2                                           |
+|Minificar JavaScript                                                |0.16                                          |     
                                                       
      
 
