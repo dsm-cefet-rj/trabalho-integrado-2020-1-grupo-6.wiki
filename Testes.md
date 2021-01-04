@@ -3,7 +3,7 @@
 - [Sobre](#sobre)
 - [Performance](#performance)
   - [Teste de performance com JMeter](#teste-de-performance-com-jmeter)
-  - [Teste de performance com Lighthouse](##teste-de-performance-com-lighthouse)
+  - [Teste de performance com Lighthouse](#teste-de-performance-com-lighthouse)
 - [Segurança](#segurança)
   - [Broken Authentication](#broken-authentication)
   - [Sensitive Data Exposure](#sensitive-data-exposure)
@@ -11,6 +11,7 @@
   - [Using Components with Known Vulnerabilities](#using-components-with-known-vulnerabilities)
     - [Relatório de dependências](#relatório-de-dependências)
   - [Issues de Segurança](#issues-de-segurança)
+  - [Dados armazenados e passados](#dados-armazenados-e-passados)
 - [Usabilidade](#usabilidade)
   - [Issues de Usabilidade](#issues-de-usabilidade)
 
@@ -235,6 +236,10 @@ Foram verificadas e escanedas um total de 2527 dependências no frontend e 261 d
 11. [Issue - 153](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/153)
 12. [Issue - 154](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/154)
 13. [Issue - 155](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/155)
+
+## Dados armazenados e passados
+
+![dados](https://i.imgur.com/PNidNKW.png)
 
 # Usabilidade
 
