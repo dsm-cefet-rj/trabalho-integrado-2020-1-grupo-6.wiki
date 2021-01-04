@@ -238,6 +238,7 @@ Foram verificadas e escanedas um total de 2527 dependências no frontend e 261 d
 13. [Issue - 155](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/issues/155)
 
 ## Dados armazenados e passados
+Print dos dados dos usuários armazenados no banco de dados e armazenados no localStorage.
 
 ![dados](https://i.imgur.com/PNidNKW.png)
 
