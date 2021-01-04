@@ -19,19 +19,19 @@
 Essa página busca relatar o resultado dos testes de performance, segurança e usabilidade da aplicação.
 
 # Performance
-Os testes de performance nessa aplicação foram realizados com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação, bem como foi utilizada a ferramenta JMeter para simular a utilização das principais funcionalidades da aplicação por 1100 usuários simultâneos.
+Os testes de performance nessa aplicação foram realizados com a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) para verificar os indicadores de performance da aplicação, bem como foi utilizada a ferramenta JMeter para simular a utilização das principais funcionalidades da aplicação por 1001 usuários simultâneos.
 
 ## Teste de performance com JMeter
 
 Para realização do teste de performance com a ferramente JMeter, foi projetado plano de teste com a seguinte configuração:
-* Number of Threads(users): 1100
+* Number of Threads(users): 1001
 * Ramp-up period (seconds): 1
 * Loop-count: 1
 * Usuários diferentes a cada iteração
 * Definição de variáveis de usuário com resultados aleatórios para cada acesso realizado.
 
-[**Gráfico de resultados do teste de carga com 1100 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.JPG)
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/grafico-resultados-taskboard.png)
+[**Gráfico de resultados do teste de carga com 1001 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/graf-result-1001.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/graf-result-1001.png)
 
 * O número total de amostras enviadas ao servidor foi de 13200 (em preto).
 
@@ -44,11 +44,15 @@ Para realização do teste de performance com a ferramente JMeter, foi projetado
 * A mediana (número que divide as amostras em duas metades iguais foi de 514.
 
 
-**Resultados do teste da utilização da aplicação por 1100 usuários simultâneos:**
+**Resultados do teste da utilização da aplicação por 1001 usuários simultâneos:**
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summary-report-table.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/summaryreport-1001.png)
 
 Os resultados demonstram comportamento com performance adequada para a quantidade de acessos simulada. 
+
+* **Grafo de Tempo de Resposta**
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/responsetimegraph.png)
 
 
 ## Teste de performance com Lighthouse
