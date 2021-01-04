@@ -33,15 +33,15 @@ Para realização do teste de performance com a ferramente JMeter, foi projetado
 [**Gráfico de resultados do teste de carga com 1001 usuários simultâneos**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/graf-result-1001.png)
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-6/blob/main/docs/Testes/testes%20de%20performance/graf-result-1001.png)
 
-* O número total de amostras enviadas ao servidor foi de 13200 (em preto).
+* O número total de amostras enviadas ao servidor foi de 13013 (em preto).
 
-* A média do número total de amostras enviadas ao servidor foi de 785 (em azul).
+* A média do número total de amostras enviadas ao servidor foi de 1970 (em azul).
 
-* O desvio-padrão em tempo real de saída foi de 857 (em vermelho). Idealmente, este número deveria ser zero, ou muito baixo.
+* O desvio-padrão em tempo real de saída foi de 2826 (em vermelho). Idealmente, este número deveria ser zero, ou muito baixo.
 
-* A taxa de throughput (número de requisições que o servidor processou por minuto) foi de cerca de 41,732 por minuto (em verde).
+* A taxa de throughput (número de requisições que o servidor processou por minuto) foi de cerca de 24,490 por minuto (em verde).
 
-* A mediana (número que divide as amostras em duas metades iguais foi de 514.
+* A mediana (número que divide as amostras em duas metades iguais) foi de 1231 (em roxo).
 
 
 **Resultados do teste da utilização da aplicação por 1001 usuários simultâneos:**
